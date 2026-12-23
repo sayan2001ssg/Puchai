@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>For you, at midnight</title>
+<meta name="claude:search" content="An animated New Year 2027 love letter website. Ring a jhumka bell to part yellow gingham curtains, then scroll past a scrapbook road with a little motorbike, Kolkata cafe and Durga Pujo scenes, a photo booth, a shelf of love-note books, a sea scene and twelve wish lanterns. Bright, playful greeting-card style in yellow, rose and maroon.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#4b1522">
+<meta property="og:title" content="For you, at midnight">
+<meta property="og:description" content="Something small is hanging here. Ring it.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23d92e63' d='M16 28C4 19 3 13 3 10a6.500 6.500 0 0 1 13-2 6.500 6.500 0 0 1 13 2c0 3-1 9-13 18z'/%3E%3C/svg%3E">
+<link rel="preload" href="modak-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="closed">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="gold" x1="0" x2="1"><stop offset="0" stop-color="#ffe08a"/><stop offset=".45" stop-color="#e9a52b"/><stop offset="1" stop-color="#a8620f"/></linearGradient>
+    <symbol id="jhumka" viewBox="0 0 200 270">
+      <g stroke="#7d4408" stroke-width="2.500">
+        <g fill="url(#gold)">
+          <circle cx="100" cy="22" r="13"/><circle cx="122" cy="34" r="13"/><circle cx="122" cy="58" r="13"/><circle cx="100" cy="70" r="13"/><circle cx="78" cy="58" r="13"/><circle cx="78" cy="34" r="13"/>
+        </g>
+        <circle cx="100" cy="46" r="15" fill="#d92e63"/>
+        <path d="M94 82h12v16H94z" fill="url(#gold)"/>
+        <path d="M100 94c-46 0-78 40-82 92h164c-4-52-36-92-82-92z" fill="url(#gold)"/>
+        <path d="M44 132q56 18 112 0M29 158q71 20 142 0" fill="none" stroke-width="4"/>
+        <rect x="12" y="184" width="176" height="18" rx="9" fill="url(#gold)"/>
+      </g>
+      <g fill="#d92e63"><circle cx="64" cy="152" r="5"/><circle cx="88" cy="157" r="5"/><circle cx="112" cy="157" r="5"/><circle cx="136" cy="152" r="5"/></g>
+      <path d="M58 122q14-18 34-20" fill="none" stroke="#fff6d8" stroke-width="6" stroke-linecap="round"/>
+      <g fill="url(#gold)" stroke="#7d4408" stroke-width="2">
+        <g class="bead"><path d="M28 202v14"/><circle cx="28" cy="224" r="9"/></g>
+        <g class="bead"><path d="M57 202v22"/><circle cx="57" cy="233" r="9"/></g>
+        <g class="bead"><path d="M86 202v28"/><circle cx="86" cy="240" r="9"/></g>
+        <g class="bead"><path d="M114 202v28"/><circle cx="114" cy="240" r="9"/></g>
+        <g class="bead"><path d="M143 202v22"/><circle cx="143" cy="233" r="9"/></g>
+        <g class="bead"><path d="M172 202v14"/><circle cx="172" cy="224" r="9"/></g>
+      </g>
+    </symbol>
+    <symbol id="heart" viewBox="0 0 32 30"><path d="M16 29C3 19 1 13 1 9a7.500 7.500 0 0 1 15-2 7.500 7.500 0 0 1 15 2c0 4-2 10-15 20z"/></symbol>
+    <symbol id="flower" viewBox="0 0 60 60"><g fill="currentColor"><circle cx="30" cy="13" r="12"/><circle cx="46" cy="25" r="12"/><circle cx="40" cy="44" r="12"/><circle cx="20" cy="44" r="12"/><circle cx="14" cy="25" r="12"/></g><circle cx="30" cy="31" r="9" fill="#ffd53d"/></symbol>
+  </defs>
+</svg>
+
+<!-- Opening screen: gingham curtains and the bell -->
+<div id="gate">
+  <div class="curtain left"></div><div class="curtain right"></div>
+  <div class="valance"></div>
+  <div class="hang">
+    <button id="ring" aria-label="Ring the jhumka to open"><i class="cord"></i><svg><use href="#jhumka"/></svg></button>
+  </div>
+  <div class="tag">
+    <p id="clock">2027 is here</p>
+    <p class="hand">Psst, <span data-her>Puchai</span>. Ring the jhumka.</p>
+    <button id="ring2" class="btn">Ring it</button>
+    <p id="early" class="hand" role="status"></p>
+  </div>
+</div>
+
+<canvas id="fx" aria-hidden="true"></canvas>
+<button id="music" aria-label="Music" aria-pressed="false" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="6" cy="18" r="3.5"/><circle cx="17" cy="16" r="3.5"/><path class="off" d="M3 3l18 18" stroke="#d92e63" stroke-width="3"/></svg></button>
+
+<main inert>
+
+<header class="hero">
+  <div class="rays"></div>
+  <div class="bunting" aria-hidden="true"><b>2</b><b>0</b><svg><use href="#heart"/></svg><b>2</b><b>7</b></div>
+  <div class="heroin">
+    <div class="herotext">
+      <h1>Happy New Year, <span data-her>Puchai</span></h1>
+      <p>A whole new year, and the first thing I want in it is you. So I made you a little world. Scroll slowly, tap everything, and smile a lot. That last one is an order.</p>
+      <a class="btn" href="#road">Come with me</a>
+    </div>
+    <figure class="portrait">
+      <div class="scallop"></div>
+      <img src="saree.jpg" width="1100" height="1137" alt="The two of us smiling at each other, him in a purple kurta, her in a pink and gold saree">
+      <svg class="fl f1"><use href="#flower"/></svg><svg class="fl f2"><use href="#flower"/></svg><svg class="fl f3"><use href="#flower"/></svg>
+      <figcaption class="hand">Look at how we look at each other.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section id="road">
+  <h2>My favourite road is any road with you on it</h2>
+  <div class="trip">
+    <svg class="lane" aria-hidden="true"><path class="tar"/><path class="done"/><path class="dash"/></svg>
+    <div class="bike" aria-hidden="true">
+      <svg viewBox="0 0 160 130">
+        <g class="puff" fill="#d92e63"><use href="#heart" x="2" y="78" width="13" height="12"/><use href="#heart" x="-10" y="66" width="9" height="9"/></g>
+        <path d="M58 26q-26 4-40 22 16-2 24 4 4-14 18-14z" fill="#24111a"/>
+        <path d="M46 88q-6-34 12-42l18 6 2 36z" fill="#d92e63"/><path d="M48 60q-20 14-30 10 10 10 32 6z" fill="#f0a63a"/>
+        <circle cx="61" cy="34" r="12" fill="#e2a783"/><path d="M48 34a14 14 0 0 1 27-6q-14 0-18 14z" fill="#24111a"/>
+        <path d="M74 88l-2-30q4-12 16-10l10 14-4 24z" fill="#6a2a9a"/>
+        <circle cx="90" cy="34" r="13" fill="#d49a72"/><path d="M76 34a14 14 0 0 1 28-3q-16 1-19 9z" fill="#ffd53d"/><path d="M88 47q12 0 14-9l-9 1z" fill="#24111a"/>
+        <path d="M90 58l24 10" stroke="#6a2a9a" stroke-width="9" stroke-linecap="round"/><path d="M60 58l24 8" stroke="#e2a783" stroke-width="7" stroke-linecap="round"/>
+        <path d="M40 84h52l8-10h16l8 14-20 18H60z" fill="#4b1522"/><path d="M92 74h26l4 12H94z" fill="#7d2438"/>
+        <path d="M116 66l18 38" stroke="#5b5560" stroke-width="5"/><path d="M106 62l16 4" stroke="#24111a" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="126" cy="74" r="7" fill="#fff3b8" stroke="#5b5560" stroke-width="3"/>
+        <path d="M30 108h50" stroke="#a9a2ad" stroke-width="6" stroke-linecap="round"/>
+        <g class="wheel" style="transform-origin:40px 106px"><circle cx="40" cy="106" r="17" fill="#fff" stroke="#24111a" stroke-width="7"/><path d="M40 90v32M24 106h32" stroke="#a9a2ad" stroke-width="2"/></g>
+        <g class="wheel" style="transform-origin:134px 106px"><circle cx="134" cy="106" r="17" fill="#fff" stroke="#24111a" stroke-width="7"/><path d="M134 90v32M118 106h32" stroke="#a9a2ad" stroke-width="2"/></g>
+        <use class="swing" href="#jhumka" x="104" y="76" width="16" height="22"/>
+      </svg>
+    </div>
+    <article class="stop"><img src="victoria.jpg" width="1100" height="1467" loading="lazy" alt="Selfie outside Victoria, her in yellow gingham">
+      <p class="hand">Victoria standing right behind us in all its glory, and the prettiest thing in the frame is still the girl in yellow gingham.</p></article>
+    <article class="stop duo"><img src="pout.jpg" width="266" height="176" loading="lazy" alt="Selfie by the water, her pouting"><img src="shades.jpg" width="266" height="316" loading="lazy" alt="Him in sunglasses, her leaning into the photo from below">
+      <p class="hand">The pout. The sneaking into my selfie sideways. I would like a lifetime supply of both, please.</p></article>
+    <article class="stop"><img src="mirror.jpg" width="536" height="636" loading="lazy" alt="Mirror selfie in a shop, him leaning on her head">
+      <p class="hand">You were looking at the mirror. I was looking at you. This is a pattern, and I have no plans to fix it.</p></article>
+    <article class="stop duo"><img src="keys.jpg" width="536" height="636" loading="lazy" alt="A jhumka hanging from a bike key"><img src="bike.jpg" width="536" height="418" loading="lazy" alt="The motorbike, parked">
+      <p class="hand">The jhumka on my bike keys. It jingles at every turn, so even when I ride alone, I never really do.</p></article>
+    <article class="stop"><img src="dinner.jpg" width="1100" height="825" loading="lazy" alt="A phone at dinner showing the two of us squeezed into a selfie">
+      <p class="hand">Dinner was good. Having you squished against my shoulder was the actual meal.</p></article>
+    <article class="stop"><img src="selfie.jpg" width="536" height="636" loading="lazy" alt="Her smiling close to the camera, him behind her">
+      <p class="hand">You in front, me right behind you. That is where I will be in 2027 too, and in every year after it.</p></article>
+  </div>
+</section>
+
+<section id="kolkata">
+  <h2>Kolkata, where my best memories have your face in them</h2>
+  <div class="city">
+    <article>
+      <svg viewBox="0 0 400 300" role="img" aria-label="A cafe table for two with steaming cups, a kathi roll and sweets">
+        <rect width="400" height="300" fill="#ffd0dc"/><rect x="40" y="34" width="320" height="150" rx="14" fill="#fff"/><rect x="50" y="44" width="300" height="130" rx="8" fill="#8fd0e8"/>
+        <path d="M50 174v-34h36v-22h30v30h34v-44q24-34 48 0v44h40v-24h34v18h44v32z" fill="#5fa3c9"/><path d="M200 44v130M50 100h300" stroke="#fff" stroke-width="7"/>
+        <path d="M28 20h344v24q-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0-17 22-34.4 0z" fill="#d92e63"/>
+        <ellipse cx="200" cy="252" rx="180" ry="38" fill="#4b1522"/><ellipse cx="200" cy="244" rx="180" ry="38" fill="#a8562a"/>
+        <g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path class="steam" d="M96 180q-10-12 0-24t0-24"/><path class="steam" style="animation-delay:-1s" d="M116 180q-10-12 0-24t0-24"/><path class="steam" style="animation-delay:-.6s" d="M284 180q-10-12 0-24t0-24"/><path class="steam" style="animation-delay:-1.6s" d="M304 180q-10-12 0-24t0-24"/></g>
+        <ellipse cx="106" cy="246" rx="48" ry="11" fill="#fff"/><path d="M136 204q28 0 20 18-6 10-26 8" fill="none" stroke="#6a2a9a" stroke-width="8"/><path d="M72 192h68q0 50-24 52H96q-24-2-24-52z" fill="#6a2a9a"/><ellipse cx="106" cy="192" rx="34" ry="8" fill="#5f2f0e"/>
+        <ellipse cx="294" cy="246" rx="48" ry="11" fill="#fff"/><path d="M264 204q-28 0-20 18 6 10 26 8" fill="none" stroke="#d92e63" stroke-width="8"/><path d="M260 192h68q0 50-24 52h-20q-24-2-24-52z" fill="#d92e63"/><ellipse cx="294" cy="192" rx="34" ry="8" fill="#c98a4b"/>
+        <ellipse cx="200" cy="258" rx="50" ry="14" fill="#ffd53d"/><path d="M160 250l54-22q12 4 8 18l-52 18q-14-2-10-14z" fill="#e9a52b"/><path d="M156 252l30-12 10 18-26 9q-16-1-14-15z" fill="#fff"/><path d="M206 230q10-10 16 0t4 12" fill="none" stroke="#4d9a3a" stroke-width="5" stroke-linecap="round"/><circle cx="226" cy="258" r="9" fill="#fff"/><circle cx="240" cy="253" r="8" fill="#fff6e0"/>
+        <g transform="translate(186 196)"><g class="lub"><use href="#heart" width="28" height="26" fill="#d92e63"/></g></g>
+      </svg>
+      <h3>Cafe hopping</h3>
+      <p class="hand">"One coffee" was never one coffee. It was one cafe, then the next one, then something to eat on the way to the one after that. I loved the food, Puchai. I loved you stealing mine even more.</p>
+    </article>
+    <article>
+      <svg viewBox="0 0 400 300" role="img" aria-label="The two of us walking to a glowing Durga Pujo pandal at night, with lights, dhak drums and falling shiuli flowers">
+        <rect width="400" height="300" fill="#2f1046"/><path d="M0 250h400v50H0z" fill="#4b1522"/>
+        <path d="M150 300l30-52h40l30 52z" fill="#d92e63"/>
+        <path d="M56 250V170l30-46 28-10 86-66 86 66 28 10 30 46v80z" fill="#d92e63"/><path d="M200 26l14 26h-28z" fill="#ffd53d"/><path d="M40 176l46-56 30 56zM284 176l30-56 46 56z" fill="#ffab2e"/>
+        <path d="M92 250v-38a108 116 0 0 1 216 0v38z" fill="#fff"/><path d="M112 250v-36a88 96 0 0 1 176 0v36z" fill="#ffb02e"/><path d="M136 250v-32a64 74 0 0 1 128 0v32z" fill="#ffe58a"/>
+        <path d="M20 28Q200 64 380 28" fill="none" stroke="#8a5aa8" stroke-width="3"/><circle class="bulb" cx="20" cy="28" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="56" cy="34" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="92" cy="40" r="5" style="animation-delay:-0.8s"/><circle class="bulb" cx="128" cy="43" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="164" cy="45" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="200" cy="46" r="5" style="animation-delay:-0.8s"/><circle class="bulb" cx="236" cy="45" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="272" cy="43" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="308" cy="40" r="5" style="animation-delay:-0.8s"/><circle class="bulb" cx="344" cy="34" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="380" cy="28" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="92" cy="212" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="96" cy="176" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="112" cy="144" r="5" style="animation-delay:-0.8s"/><circle class="bulb" cx="136" cy="118" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="166" cy="102" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="200" cy="96" r="5" style="animation-delay:-0.8s"/><circle class="bulb" cx="234" cy="102" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="264" cy="118" r="5" style="animation-delay:-0.4s"/><circle class="bulb" cx="288" cy="144" r="5" style="animation-delay:-0.8s"/><circle class="bulb" cx="304" cy="176" r="5" style="animation-delay:-0.0s"/><circle class="bulb" cx="308" cy="212" r="5" style="animation-delay:-0.4s"/>
+        <g class="dhak"><rect x="22" y="222" width="62" height="42" rx="20" fill="#a8562a"/><ellipse cx="26" cy="243" rx="9" ry="21" fill="#fff"/><path d="M40 224l12 38 12-38 10 34" fill="none" stroke="#fff" stroke-width="3"/><path d="M60 222q6-26 26-30-4 22-14 32z" fill="#fff"/></g>
+        <g class="dhak" style="animation-delay:-.2s"><rect x="316" y="222" width="62" height="42" rx="20" fill="#a8562a"/><ellipse cx="374" cy="243" rx="9" ry="21" fill="#fff"/><path d="M360 224l-12 38-12-38-10 34" fill="none" stroke="#fff" stroke-width="3"/><path d="M340 222q-6-26-26-30 4 22 14 32z" fill="#fff"/></g>
+        <g class="walk"><path d="M164 284q-2-54 16-58 18 4 16 58z" fill="#fff"/><path d="M164 284l1-12h30l1 12zM172 232l20 36-3 6-20-34z" fill="#c8102e"/><circle cx="180" cy="214" r="12" fill="#24111a"/><circle cx="180" cy="224" r="7" fill="#24111a"/><circle cx="188" cy="208" r="4" fill="#fff"/>
+        <path d="M206 286v-46q2-18 17-18t17 18v46h-14v-16h-6v16z" fill="#6a2a9a"/><circle cx="223" cy="207" r="13" fill="#24111a"/><path d="M194 246q8 14 14 0" fill="none" stroke="#d49a72" stroke-width="6" stroke-linecap="round"/></g>
+        <g class="fall" style="animation-delay:-0s"><g transform="translate(60 60)"><g fill="#fff"><circle cy="-6" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="4" cy="6" r="5"/><circle cx="-4" cy="6" r="5"/><circle cx="-6" cy="-1" r="5"/></g><circle r="3.5" fill="#ff7a1a"/></g></g><g class="fall" style="animation-delay:-2.2s"><g transform="translate(130 20)"><g fill="#fff"><circle cy="-6" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="4" cy="6" r="5"/><circle cx="-4" cy="6" r="5"/><circle cx="-6" cy="-1" r="5"/></g><circle r="3.5" fill="#ff7a1a"/></g></g><g class="fall" style="animation-delay:-3.6s"><g transform="translate(270 40)"><g fill="#fff"><circle cy="-6" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="4" cy="6" r="5"/><circle cx="-4" cy="6" r="5"/><circle cx="-6" cy="-1" r="5"/></g><circle r="3.5" fill="#ff7a1a"/></g></g><g class="fall" style="animation-delay:-1.1s"><g transform="translate(345 70)"><g fill="#fff"><circle cy="-6" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="4" cy="6" r="5"/><circle cx="-4" cy="6" r="5"/><circle cx="-6" cy="-1" r="5"/></g><circle r="3.5" fill="#ff7a1a"/></g></g><g class="fall" style="animation-delay:-4.8s"><g transform="translate(205 10)"><g fill="#fff"><circle cy="-6" r="5"/><circle cx="6" cy="-1" r="5"/><circle cx="4" cy="6" r="5"/><circle cx="-4" cy="6" r="5"/><circle cx="-6" cy="-1" r="5"/></g><circle r="3.5" fill="#ff7a1a"/></g></g>
+      </svg>
+      <h3>Durga Pujo</h3>
+      <p class="hand">Pandal hopping till our feet gave up. Lights everywhere, dhak in the air, crowds on every side, and your hand in mine so I wouldn't lose you. Everyone was looking at the pandals. I was just happy to be spending those days with you.</p>
+    </article>
+  </div>
+  <button id="pujo" class="btn">Play the dhak</button>
+</section>
+
+<section id="booth">
+  <div class="machine">
+    <div class="slot"></div>
+    <div class="paper"><div class="strip">
+      <img src="booth1.jpg" width="760" height="568" alt="Him kissing her cheek"><img src="booth2.jpg" width="760" height="568" alt="Her kissing his cheek"><img src="booth3.jpg" width="760" height="567" alt="Both of them leaning together, laughing"><img src="booth4.jpg" width="760" height="568" alt="Him with his eyes closed, her smiling at the camera">
+      <p class="hand" id="cap">One kiss for you.<br>One kiss for me.</p></div></div>
+    <div class="flash"></div>
+  </div>
+  <div class="boothtext">
+    <h2>Four frames, and I fall for you in every one</h2>
+    <p>Frame one, I kiss you. Frame two, you kiss me back. Frame three, we forget how to pose. Frame four, my eyes are closed because I already have everything I wanted to see.</p>
+    <p>I am so in love with you that it has stopped feeling like an event and started feeling like the weather I live in.</p>
+    <button id="snap" class="btn">Take another strip</button>
+  </div>
+</section>
+
+<section id="shelf">
+  <h2>If you were a bookshop, I would never leave</h2>
+  <p class="lead">Everything you do for me, filed properly. Pull one out.</p>
+  <div class="library">
+    <img src="bookshop.jpg" width="1100" height="1263" loading="lazy" alt="Mirror selfie in a bookshop, him kissing her head">
+    <div class="case">
+      <div class="open" aria-live="polite"><h3 id="bt"></h3><p class="hand" id="bn"></p></div>
+      <div class="books" id="books"></div>
+      <div class="plank"></div>
+    </div>
+  </div>
+</section>
+
+<section id="sea">
+  <div class="sun"></div>
+  <div class="seatext">
+    <h2>Long distance is hard, Puchai. I miss you in waves</h2>
+    <p>I miss you in the middle of perfectly good days. I see something funny and turn to show you, and there is only a phone where you should be. A call can carry your voice, but it can't carry your head on my shoulder.</p>
+    <p>I miss our Kolkata evenings. I miss walking next to you with nowhere to be. I even miss saying bye, because it meant you had just been here. So I count the days, I replay your laugh, and I love you across every single kilometre.</p>
+    <div class="wire" role="img" aria-label="A heart travelling back and forth between Kuttus and Puchai"><b data-me>Kuttus</b><i><svg viewBox="0 0 32 30"><use href="#heart"/></svg></i><b data-her>Puchai</b></div>
+    <p class="hand">The distance is only for now. You and me are for always.</p>
+    <div class="taped"><img src="sea.jpg" width="268" height="336" loading="lazy" alt="Blue sea with a hill on the horizon"><img src="boat.jpg" width="264" height="336" loading="lazy" alt="The front of a blue boat heading out over the water"></div>
+  </div>
+  <div class="holdbox">
+    <button id="hold" aria-describedby="holdnote"><svg viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="47"/><circle id="arc" cx="50" cy="50" r="47" pathLength="100"/></svg><img src="hands.jpg" width="266" height="316" draggable="false" alt="Our hands, holding on over the water"></button>
+    <p id="holdnote" class="hand" role="status">Press and hold my hand.</p>
+  </div>
+  <div class="waves" aria-hidden="true">
+    <svg class="w1" viewBox="0 0 2400 160" preserveAspectRatio="none"><path/></svg>
+    <svg class="boat" viewBox="0 0 140 100"><path d="M70 6v58" stroke="#4b1522" stroke-width="5"/><path d="M75 8q38 22 42 50H75z" fill="#ffd53d"/><path d="M65 16Q42 34 36 58h29z" fill="#fff"/><path d="M12 64h118q-10 30-34 30H42Q18 94 12 64z" fill="#2456a6"/><path d="M12 64h118l-3 9H15z" fill="#5f93dd"/><use href="#heart" x="84" y="32" width="16" height="15" fill="#d92e63"/></svg>
+    <svg class="w2" viewBox="0 0 2400 160" preserveAspectRatio="none"><path/></svg>
+    <svg class="w3" viewBox="0 0 2400 160" preserveAspectRatio="none"><path/></svg>
+  </div>
+</section>
+
+<section id="wishes">
+  <div class="stars" aria-hidden="true"></div>
+  <h2>Twelve lanterns, twelve wishes for your 2027</h2>
+  <p class="lead">One for every month. Light them all and see what the sky does.</p>
+  <div class="lanterns" id="lanterns"></div>
+  <p class="wish hand" id="wish" aria-live="polite"></p>
+</section>
+
+<section id="letter">
+  <div class="sheet">
+    <img class="clip" src="close.jpg" width="266" height="176" loading="lazy" alt="Our heads together, her making a face">
+    <h2>One last thing, <span data-her>Puchai</span></h2>
+    <div class="hand">
+      <p>I don't think you know how much you hold up in my life. You make the hard days shorter and the good days louder. You make me want to be kinder, braver and slightly more punctual.</p>
+      <p>You are the person I tell things to in my head before I tell them to you out loud. You are the first name I think of when something goes right, and the only voice I want when something goes wrong.</p>
+      <p>These kilometres between us have taught me one thing: I would rather miss you than have anyone else close by. But I am greedy, and I want you here.</p>
+      <p>So here is my promise for this year: more Kolkata, more cafes, more pandals, more forehead kisses, and far less time apart. I will choose you on the easy days and hold on tighter on the others.</p>
+      <p>Thank you for being mine. I love you more than last year, and a little less than next year.</p>
+      <p class="sign">Yours, always<span id="from">, Kuttus</span></p>
+    </div>
+    <button id="finale" class="btn">Fill the sky for us</button>
+  </div>
+  <svg class="lastbell" aria-hidden="true"><use href="#jhumka"/></svg>
+</section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
